@@ -1,6 +1,6 @@
 # Career Circuit
 
-Björn Fries's portfolio. The home page is a career track; `/cv` presents the same evidence as a classic, newest-first CV. Both views link to prerendered checkpoint and case-study pages.
+Björn Fries's portfolio. The home page is a scroll-driven career circuit with Previous and Next controls; `/cv` presents the same evidence as a classic, newest-first CV. Collected pickups last for the current visit and link to their evidence. Without JavaScript, the home page shows a readable checkpoint list. Both views link to prerendered checkpoint and case-study pages.
 
 ## Run locally
 
