@@ -16,20 +16,22 @@
 </svelte:head>
 
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-	<div class="shell header-inner">
-		<a class="brand" href={resolve('/')}>
-			<span class="brand-mark" aria-hidden="true">CC</span>
-			<span>{profile.name}</span>
-		</a>
-		<nav aria-label="Main navigation">
-			<a href={resolve('/')} aria-current={page.route.id === '/' ? 'page' : undefined}>Track</a>
-			<a href={resolve('/cv')} aria-current={page.route.id === '/cv' ? 'page' : undefined}>CV</a>
-		</nav>
-	</div>
-</header>
+{#if page.route.id !== '/'}
+	<header class="site-header">
+		<div class="shell header-inner">
+			<a class="brand" href={resolve('/')}>
+				<span class="brand-mark" aria-hidden="true">CC</span>
+				<span>{profile.name}</span>
+			</a>
+			<nav aria-label="Main navigation">
+				<a href={resolve('/')}>Track</a>
+				<a href={resolve('/cv')} aria-current={page.route.id === '/cv' ? 'page' : undefined}>CV</a>
+			</nav>
+		</div>
+	</header>
+{/if}
 
-<main class="shell" id="main">
+<main class:home={page.route.id === '/'} class:shell={page.route.id !== '/'} id="main">
 	{@render children()}
 </main>
 
@@ -104,6 +106,10 @@
 		padding-block: clamp(1rem, 3vw, 2.5rem) 2rem;
 	}
 
+	main.home {
+		padding: 0 0 2rem;
+	}
+
 	.footer {
 		border-top: 1px solid var(--line);
 		padding-block: 1.4rem;
@@ -118,7 +124,7 @@
 
 	.skip {
 		position: fixed;
-		z-index: 1;
+		z-index: 10;
 		top: 0.5rem;
 		left: 0.5rem;
 		transform: translateY(-150%);
