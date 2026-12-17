@@ -2,6 +2,10 @@ MIT License
 
 Copyright (c) 2026 Björn Fries
 
+This license applies to the website code and its documentation. Personal
+content under src/lib/content/ is excluded from the Software covered by this
+license. Copyright (c) 2026 Björn Fries. All rights reserved for that content.
+
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights

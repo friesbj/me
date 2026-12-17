@@ -1,0 +1,246 @@
+{
+	"profile": {
+		"name": "Björn Fries",
+		"targetRole": "Forward Deployed Engineer",
+		"supportingStrengths": ["Product Engineering", "Technical Product Ownership"],
+		"headline": "I build software with the people who use it.",
+		"intro": [
+			"As a software consultant, I built intranet solutions, set them up at customer sites and trained their developers. Later, I built low-code applications with business teams and taught them to create their own. Today, I lead an internal AI platform at SICK that gives developer teams the building blocks for their own AI applications.",
+			"Next, I want to get closer to the code again – and bring along what I learned as a service owner: thinking about adoption from day one and enabling teams to run with what we build."
+		],
+		"metric": "200+",
+		"metricDescription": "API keys issued via self-service – a team gets model access in seconds.",
+		"metricCaseStudySlug": "sick-ai-platform",
+		"throughLine": "Provide a platform, enable people, grow responsibility",
+		"contact": [
+			{ "label": "Email", "href": "mailto:mail@friesbjoern.de" },
+			{ "label": "LinkedIn", "href": "https://www.linkedin.com/in/bj%C3%B6rn-fries-1268a5101/" },
+			{ "label": "GitHub", "href": "https://github.com/friesbj" }
+		]
+	},
+	"tags": {
+		"skills": [
+			{ "id": "platform-strategy", "label": "Platform strategy" },
+			{ "id": "api-design", "label": "API design" },
+			{ "id": "evaluation", "label": "Evaluation" },
+			{ "id": "cost-control", "label": "Cost control" },
+			{ "id": "on-premises-deployment", "label": "On-premises deployment" },
+			{ "id": "customer-delivery", "label": "Customer delivery" },
+			{ "id": "developer-training", "label": "Developer training" },
+			{ "id": "public-speaking", "label": "Public speaking" },
+			{ "id": "coaching", "label": "Coaching" }
+		],
+		"technologies": [
+			{ "id": "azure-api-management", "label": "Azure API Management" },
+			{ "id": "azure-ai-foundry", "label": "Azure AI Foundry" },
+			{ "id": "intrexx", "label": "Intrexx" },
+			{ "id": "low-code", "label": "Low-code" },
+			{ "id": "sveltekit", "label": "SvelteKit" },
+			{ "id": "home-assistant", "label": "Home Assistant" },
+			{ "id": "mcp", "label": "MCP" },
+			{ "id": "webrtc", "label": "WebRTC" },
+			{ "id": "playwright", "label": "Playwright" },
+			{ "id": "angularjs", "label": "AngularJS" },
+			{ "id": "typescript", "label": "TypeScript" },
+			{ "id": "php", "label": "PHP" },
+			{ "id": "magento", "label": "Magento" },
+			{ "id": "dotnet-mvc", "label": ".NET MVC" },
+			{ "id": "liferay-portal", "label": "Liferay Portal" },
+			{ "id": "java", "label": "Java" },
+			{ "id": "c", "label": "C" },
+			{ "id": "arduino", "label": "Arduino" }
+		],
+		"themes": [
+			{ "id": "self-service", "label": "Self-service" },
+			{ "id": "enablement", "label": "Enablement" },
+			{ "id": "platform-building", "label": "Platform building" },
+			{ "id": "product-development", "label": "Product development" },
+			{ "id": "human-approval", "label": "Human approval" }
+		]
+	},
+	"stations": [
+		{
+			"slug": "sick-ai-services",
+			"start": "2025-01",
+			"end": null,
+			"title": "Service Owner AI Services",
+			"organization": "SICK",
+			"summary": "Leading an internal AI platform; AI governance and strategy; enabling teams; global Data & AI community",
+			"tagIds": ["platform-strategy", "platform-building", "enablement", "self-service"],
+			"caseStudySlugs": ["sick-ai-platform"]
+		},
+		{
+			"slug": "sick-low-code-services",
+			"start": "2023-01",
+			"end": "2024-12",
+			"title": "Service Owner Low-Code Services",
+			"organization": "SICK",
+			"summary": "Building apps with business teams; training citizen developers; global low-code community",
+			"tagIds": ["low-code", "product-development", "enablement"],
+			"caseStudySlugs": []
+		},
+		{
+			"slug": "sick-it-consultant",
+			"start": "2022-07",
+			"end": "2022-12",
+			"title": "IT Consultant Collaboration",
+			"organization": "SICK",
+			"summary": "Digitalizing business processes; building the low-code community",
+			"tagIds": ["low-code", "enablement"],
+			"caseStudySlugs": []
+		},
+		{
+			"slug": "bank-media-consultant",
+			"start": "2018-03",
+			"end": "2022-06",
+			"title": "Software Consultant",
+			"organization": "Bank-Media",
+			"summary": "Introducing Intrexx at savings and cooperative banks: installation, setup, custom apps, developer trainings",
+			"tagIds": ["intrexx", "low-code", "customer-delivery", "developer-training", "enablement"],
+			"caseStudySlugs": ["bank-media-low-code"]
+		},
+		{
+			"slug": "haufe-web-development",
+			"start": "2018-01",
+			"end": "2018-03",
+			"title": "Software & Web Developer",
+			"organization": "Haufe Group",
+			"summary": "Form manager in AngularJS and TypeScript",
+			"tagIds": ["angularjs", "typescript"],
+			"caseStudySlugs": []
+		},
+		{
+			"slug": "bank-media-development",
+			"start": "2015-09",
+			"end": "2017-12",
+			"title": "Software Developer",
+			"organization": "Bank-Media",
+			"summary": "Intranet solution for banks on Intrexx; PHP/Magento; .NET MVC",
+			"tagIds": ["intrexx", "php", "magento", "dotnet-mvc"],
+			"caseStudySlugs": []
+		},
+		{
+			"slug": "polarising-development",
+			"start": "2015-02",
+			"end": "2015-07",
+			"title": "Junior Software Developer",
+			"organization": "Polarising (Lisbon)",
+			"summary": "New intranet on Liferay Portal",
+			"tagIds": ["liferay-portal"],
+			"caseStudySlugs": []
+		},
+		{
+			"slug": "freiburg-embedded-systems",
+			"start": "2011-10",
+			"end": "2015-01",
+			"title": "B.Sc. Embedded Systems Engineering",
+			"organization": "University of Freiburg",
+			"summary": "Bachelor thesis on DFA minimization algorithms (Java)",
+			"tagIds": ["java"],
+			"caseStudySlugs": []
+		}
+	],
+	"caseStudies": [
+		{
+			"slug": "sick-ai-platform",
+			"label": "AI platform at SICK",
+			"title": "An AI platform for developer teams – so no team starts from scratch",
+			"summary": "At SICK, a global sensor manufacturer, there was no approved way to access AI models. Teams that wanted to use AI looked for their own solutions.",
+			"sections": [
+				{
+					"heading": "What we built",
+					"text": "My team builds an internal AI platform: reusable services that developer teams use to build AI applications without creating the basics themselves – model access, embeddings, data preparation and evaluation."
+				},
+				{
+					"heading": "My role",
+					"text": "I own the platform: roadmap, architecture and the team. I set the strategic direction and decide which features we build next for the developers who use it. Measurability guides that work: teams should be able to tell whether their AI features deliver – which is why evaluation is one of the platform's core building blocks."
+				},
+				{
+					"heading": "Spotlight: AI Model Service",
+					"text": "Azure was set by company strategy. I decided to introduce Azure API Management in front of Azure AI Foundry to make the service scale: load balancing across model deployments, cost control, and models from multiple providers behind one consistent API. With self-service onboarding and documentation, developer teams request their own API key and can start building within seconds."
+				},
+				{
+					"heading": "Outcome",
+					"text": "More than 200 API keys have been registered. Besides large language models, the service now also offers decision models."
+				}
+			],
+			"tagIds": [
+				"azure-api-management",
+				"azure-ai-foundry",
+				"platform-strategy",
+				"api-design",
+				"self-service",
+				"evaluation",
+				"cost-control",
+				"platform-building"
+			]
+		},
+		{
+			"slug": "bank-media-low-code",
+			"label": "Low-code rollouts at banks",
+			"title": "On site: from server room to self-sufficient customer teams",
+			"summary": "As a software consultant, I introduced the low-code platform Intrexx at several German savings and cooperative banks. I owned the full rollout at each customer:",
+			"steps": [
+				{ "label": "Install", "text": "technical installation in the customer's own data center" },
+				{ "label": "Set up", "text": "configuring the platform for the bank's environment" },
+				{ "label": "Build", "text": "developing customer-specific applications where needed" },
+				{
+					"label": "Enable",
+					"text": "running developer trainings so the bank's own team could build applications themselves"
+				}
+			],
+			"sections": [
+				{
+					"heading": "Goal",
+					"text": "The goal: each customer's team could build its own applications after go-live."
+				}
+			],
+			"tagIds": [
+				"intrexx",
+				"low-code",
+				"on-premises-deployment",
+				"customer-delivery",
+				"developer-training",
+				"enablement"
+			]
+		},
+		{
+			"slug": "home-agent",
+			"label": "Home Agent",
+			"title": "Home Agent – talk to your smart home, stay in control",
+			"summary": "A SvelteKit app that lets you control Home Assistant through chat and voice. Instead of searching a dashboard, you ask: \"How warm is the living room?\" When the assistant wants to change something, like the heating, it asks first by default. The server – not the AI model – decides which actions are allowed and whether they were approved.",
+			"sections": [
+				{
+					"heading": "Status",
+					"text": "Text MVP implemented; voice mode in progress and so far tested against simulated services."
+				}
+			],
+			"tagIds": ["sveltekit", "home-assistant", "mcp", "webrtc", "playwright", "human-approval"],
+			"source": { "label": "Home Agent on GitHub", "href": "https://github.com/friesbj/home-agent" }
+		}
+	],
+	"sideQuests": [
+		{
+			"slug": "bike-gear-shifting",
+			"title": "Automatic bike gear shifting",
+			"summary": "University project, C and Arduino.",
+			"tagIds": ["c", "arduino"],
+			"source": {
+				"label": "Bike gear shifting on GitHub",
+				"href": "https://github.com/hagemeib/Automatic-bike-gear-shifting"
+			}
+		},
+		{
+			"slug": "ai-in-industry",
+			"title": "Public speaking",
+			"summary": "Master class \"AI in Industry: From Hype to Everyday Use\" at Käpsele Innovation Festival 2026, using a maturity model from idea through experiment and pilot to production.",
+			"tagIds": ["public-speaking"]
+		},
+		{
+			"slug": "badminton",
+			"title": "Badminton",
+			"summary": "2nd Bundesliga regular until 2018, German U22 doubles champion 2013, licensed C-level coach.",
+			"tagIds": ["coaching"]
+		}
+	]
+}
